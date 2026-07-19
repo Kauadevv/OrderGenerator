@@ -1,0 +1,7 @@
+.idea/
+__pycache__/
+*.pyc
+
+BancoDeDados/*.jsonl
+Engine/*.json
+Engine/*.txt
